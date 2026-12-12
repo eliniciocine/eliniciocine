@@ -662,6 +662,68 @@ nav {
 }
 .cal-row:hover .cal-thumb img { transform: scale(1.05); }
 
+.cal-feature {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding: 1.5rem 0;
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+.cal-feature-img { aspect-ratio: 16 / 9; overflow: hidden; }
+.cal-feature-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
+.cal-feature:hover .cal-feature-img img { transform: scale(1.03); }
+.cal-feature-info .cal-tag { margin-top: 0; }
+.cal-feature-date {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: var(--dark);
+    margin-top: 0.85rem;
+}
+.cal-feature-film {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--blue);
+    margin-top: 0.6rem;
+}
+.cal-feature-more {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-top: 1.1rem;
+}
+.cal-cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.25rem 0 1.5rem;
+}
+.cal-cta p { font-size: 0.85rem; font-weight: 300; color: var(--dark); margin: 0; max-width: 60ch; }
+.cal-cta-btn {
+    flex-shrink: 0;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--dark);
+    text-decoration: none;
+    border: 1.5px solid var(--dark);
+    padding: 0.6rem 1rem;
+    transition: background 0.12s, color 0.12s;
+}
+.cal-cta-btn:hover { background: var(--dark); color: #fff; }
+
 /* FOOTER */
 footer {
     padding: 1.5rem 4%;
@@ -698,6 +760,9 @@ footer a { color: var(--red); text-decoration: none; }
     .cal-thumb { aspect-ratio: 4/3; width: 80px; }
     .cal-info-title { font-size: 0.82rem; }
     .cal-info-film, .cal-info-venue { font-size: 0.7rem; }
+    .cal-feature { grid-template-columns: 1fr; gap: 1rem; padding: 1rem 0; }
+    .cal-feature-date { font-size: 1.8rem; }
+    .cal-cta { flex-direction: column; align-items: flex-start; gap: 0.85rem; }
     .about-section { padding-top: 1.5rem; }
 }
 .nav-right { display: flex; align-items: center; gap: 2rem; }
@@ -836,98 +901,21 @@ footer a { color: var(--red); text-decoration: none; }
 <!-- CARTELERA -->
 <div class="section-label" data-en="Screenings" data-es="Cartelera" id="cartelera" style="font-size: 1.8rem; font-weight: 900; letter-spacing: -0.02em; padding: 1rem 4% 0.75rem; line-height: 1; color: var(--dark); text-transform: uppercase;">Cartelera</div>
 <div class="calendar-wrap">
-<div class="cal-month-header" data-en="December 2026" data-es="Diciembre 2026">Diciembre 2026</div>
-<div class="cal-columns">
-<a class="cal-row" href="/la-hora-de-la-estrella/">
-<div class="cal-date-box">
-<div class="cal-day-num">7</div>
-<div class="cal-day-label">Dic</div>
+<div class="cal-month-header" data-en="Coming soon" data-es="Próximamente">Próximamente</div>
+<a class="cal-feature" href="/all-of-a-sudden/">
+<div class="cal-feature-img"><img alt="All of a Sudden" src="/img/stills/AOAS still 1.jpg" loading="lazy"/></div>
+<div class="cal-feature-info">
+<div class="cal-tag" data-en="Mexico release" data-es="Estreno en México">Estreno en México</div>
+<div class="cal-feature-date" data-en="February 11, 2027" data-es="11 de febrero de 2027">11 de febrero de 2027</div>
+<div class="cal-feature-film">All of a Sudden</div>
+<div class="cal-info-venue"><span style="color:var(--blue);">Ryūsuke Hamaguchi</span> · <span data-en="France, Japan · 2026" data-es="Francia, Japón · 2026">Francia, Japón · 2026</span></div>
+<div class="cal-feature-more" data-en="See the film →" data-es="Ver la película →">Ver la película →</div>
 </div>
-<div class="cal-info">
-<div class="cal-info-film" data-en="The Hour of the Star" data-es="La hora de la estrella">La hora de la estrella</div>
-<div class="cal-info-venue">Cineclub Casa de la Primera Imprenta · Cuauhtémoc, CDMX</div>
-<div class="cal-info-times" data-en="17:00 h" data-es="17:00 h">17:00 h</div>
-<div class="cal-tag" data-en="«La vida que nos pertenece» series · Cine en la Ciudad" data-es="Ciclo «La vida que nos pertenece» · Cine en la Ciudad">Ciclo «La vida que nos pertenece» · Cine en la Ciudad</div>
-</div>
-<div class="cal-thumb"><img alt="" src="/img/stills/LHDLE 2.png" loading="lazy"/></div>
 </a>
-<a class="cal-row" href="/all-of-a-sudden/">
-<div class="cal-date-box">
-<div class="cal-day-num">7</div>
-<div class="cal-day-label">Dic</div>
+<div class="cal-cta">
+<p data-en="We're putting together our 2027 programme. Would you like to screen one of our films at your cinema, film club or festival?" data-es="Estamos armando la cartelera de 2027. ¿Quieres programar alguna de nuestras películas en tu sala, cineclub o festival?">Estamos armando la cartelera de 2027. ¿Quieres programar alguna de nuestras películas en tu sala, cineclub o festival?</p>
+<a class="cal-cta-btn" href="#contacto" data-en="Get in touch →" data-es="Escríbenos →">Escríbenos →</a>
 </div>
-<div class="cal-info">
-<div class="cal-info-film" data-en="All of a Sudden" data-es="All of a Sudden">All of a Sudden</div>
-<div class="cal-info-venue">Cineteca Nacional de las Artes · CDMX</div>
-<div class="cal-info-times" data-en="12:50 & 18:30 h · Theater 2" data-es="12:50 y 18:30 h · Sala 2">12:50 y 18:30 h · Sala 2</div>
-<div class="cal-tag" data-en="80th Muestra Internacional de Cine" data-es="80 Muestra Internacional de Cine">80 Muestra Internacional de Cine</div>
-</div>
-<div class="cal-thumb"><img alt="" src="/img/stills/AOAS still 1.jpg" loading="lazy"/></div>
-</a>
-<a class="cal-row" href="/all-of-a-sudden/">
-<div class="cal-date-box">
-<div class="cal-day-num">7</div>
-<div class="cal-day-label">Dic</div>
-</div>
-<div class="cal-info">
-<div class="cal-info-film" data-en="All of a Sudden" data-es="All of a Sudden">All of a Sudden</div>
-<div class="cal-info-venue">Cineteca Nacional Chapultepec · CDMX</div>
-<div class="cal-info-times" data-en="18:00 h · Theater 2" data-es="18:00 h · Sala 2">18:00 h · Sala 2</div>
-<div class="cal-tag" data-en="80th Muestra Internacional de Cine" data-es="80 Muestra Internacional de Cine">80 Muestra Internacional de Cine</div>
-</div>
-<div class="cal-thumb"><img alt="" src="/img/stills/AOAS still 1.jpg" loading="lazy"/></div>
-</a>
-<a class="cal-row" href="/las-corrientes/">
-<div class="cal-date-box">
-<div class="cal-day-num">8</div>
-<div class="cal-day-label">Dic</div>
-</div>
-<div class="cal-info">
-<div class="cal-info-film" data-en="The Currents" data-es="Las corrientes">Las corrientes</div>
-<div class="cal-info-venue">Salón Indien, Centro Cultural Jaime Torres Bodet · Zacatenco, CDMX</div>
-<div class="cal-info-times" data-en="12:00, 16:00 & 18:00 h" data-es="12:00, 16:00 y 18:00 h">12:00, 16:00 y 18:00 h</div>
-<div class="cal-tag" data-en="80th Muestra Internacional de Cine" data-es="80 Muestra Internacional de Cine">80 Muestra Internacional de Cine</div>
-</div>
-<div class="cal-thumb"><img alt="" src="/img/stills/LC still 1.jpg" loading="lazy"/></div>
-</a>
-<a class="cal-row" href="/all-of-a-sudden/">
-<div class="cal-date-box">
-<div class="cal-day-num">9</div>
-<div class="cal-day-label">Dic</div>
-</div>
-<div class="cal-info">
-<div class="cal-info-film" data-en="All of a Sudden" data-es="All of a Sudden">All of a Sudden</div>
-<div class="cal-info-venue">Cinematógrafo del Chopo · CDMX</div>
-<div class="cal-info-times" data-en="12:00 & 17:00 h" data-es="12:00 y 17:00 h">12:00 y 17:00 h</div>
-<div class="cal-tag" data-en="80th Muestra Internacional de Cine" data-es="80 Muestra Internacional de Cine">80 Muestra Internacional de Cine</div>
-</div>
-<div class="cal-thumb"><img alt="" src="/img/stills/AOAS still 1.jpg" loading="lazy"/></div>
-</a>
-<a class="cal-row" href="/la-hora-de-la-estrella/">
-<div class="cal-date-box">
-<div class="cal-day-num">9</div>
-<div class="cal-day-label">Dic</div>
-</div>
-<div class="cal-info">
-<div class="cal-info-film" data-en="The Hour of the Star" data-es="La hora de la estrella">La hora de la estrella</div>
-<div class="cal-info-venue">Casa Alfaque · La Paz, Baja California</div>
-</div>
-<div class="cal-thumb"><img alt="" src="/img/stills/LHDLE 2.png" loading="lazy"/></div>
-</a>
-<a class="cal-row" href="/all-of-a-sudden/">
-<div class="cal-date-box">
-<div class="cal-day-num">10</div>
-<div class="cal-day-label">Dic</div>
-</div>
-<div class="cal-info">
-<div class="cal-info-film" data-en="All of a Sudden" data-es="All of a Sudden">All of a Sudden</div>
-<div class="cal-info-venue">Salón Indien, Centro Cultural Jaime Torres Bodet · Zacatenco, CDMX</div>
-<div class="cal-info-times" data-en="12:00 & 16:00 h" data-es="12:00 y 16:00 h">12:00 y 16:00 h</div>
-<div class="cal-tag" data-en="80th Muestra Internacional de Cine" data-es="80 Muestra Internacional de Cine">80 Muestra Internacional de Cine</div>
-</div>
-<div class="cal-thumb"><img alt="" src="/img/stills/AOAS still 1.jpg" loading="lazy"/></div>
-</a>
-</div><!-- /cal-columns -->
 </div>
 <!-- QUIÉNES SOMOS -->
 <div class="section-label" data-en="About Us" data-es="Quiénes somos" id="quienes" style="font-size: 1.8rem; font-weight: 900; letter-spacing: -0.02em; padding: 1rem 4% 0.75rem; line-height: 1; color: var(--dark); text-transform: uppercase;">Quiénes somos</div>
